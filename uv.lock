@@ -245,7 +245,7 @@ wheels = [
 
 [[package]]
 name = "dotmanca"
-version = "4.50.1"
+version = "4.51.0"
 source = { editable = "." }
 default-groups = ["dev", "test"]
 dependencies = [
